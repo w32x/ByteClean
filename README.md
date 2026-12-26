@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="src/voidcleaner/assets/byteclean.png" width="112" alt="Ícone do ByteClean">
+  <img src="src/voidcleaner/assets/byteclean-256.png" width="112" alt="Ícone do ByteClean">
 </p>
 
 <h1 align="center">ByteClean</h1>
@@ -123,7 +123,7 @@ ByteClean/
 │     │  └─ main.rs          arranque e ícone da janela
 │     ├─ assets/
 │     │  ├─ icon.ico         ícone do exe e da janela
-│     │  └─ byteclean.png    ícone deste README
+│     │  └─ byteclean-256.png    ícone deste README
 │     └─ build.rs            manifesto e ícone do executável
 ├─ scripts/                  utilitários PowerShell de QA visual (captura, clique, rolagem)
 └─ Cargo.toml                workspace
