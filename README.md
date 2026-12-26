@@ -15,6 +15,7 @@
   <img alt="Licença MIT" src="https://img.shields.io/badge/licen%C3%A7a-MIT-yellow?style=flat-square">
   <img alt="Administrador" src="https://img.shields.io/badge/manifesto-requireAdministrator-B45309?style=flat-square">
   <a href="https://github.com/w32x"><img alt="GitHub w32x" src="https://img.shields.io/badge/GitHub-w32x-181717?style=flat-square&logo=github&logoColor=white"></a>
+  <a href="https://github.com/w32x/ByteClean/stargazers"><img alt="Estrelas no GitHub" src="https://img.shields.io/github/stars/w32x/ByteClean?style=flat-square&label=estrelas&color=FF6B2B&logo=github&logoColor=white"></a>
 </p>
 
 ## O que é
