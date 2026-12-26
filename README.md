@@ -133,6 +133,6 @@ ByteClean/
 
 ByteClean is a native Windows 11 cleanup, debloat and tweak tool in Rust and egui: temporary files, SHA-256 duplicate finder, large files, empty folders, a 3-pass shredder, Game Mode with rollback, a YARA scanner, telemetry catalog, system tweaks and Store bloatware removal, each with a backup. Runs with UAC at startup and has BYTECLEAN_TESTE_SEM_ADMIN=1 for UI testing without elevation. No Electron and no web runtime. See the Portuguese sections above for the full details.
 
-<p align="center">Feito por <a href="https://github.com/w32x">@w32x</a> · outros apps: <a href="https://github.com/w32x/ThermalStrike">ThermalStrike</a> · <a href="https://github.com/w32x/ByteClean">ByteClean</a> · <a href="https://github.com/w32x/OptiScaler">OptiScaler</a> · <a href="https://github.com/w32x/WinBoot">WinBoot</a></p>
+<p align="center">Feito por <a href="https://github.com/w32x">@w32x</a> · outros apps: <a href="https://github.com/w32x/ThermalStrike">ThermalStrike</a> · <a href="https://github.com/w32x/ByteClean">ByteClean</a> · <a href="https://github.com/w32x/OptiScaler">OptiScaler</a> · <a href="https://github.com/w32x/WinBoot">WinBoot</a> · <a href="https://w32x.github.io/">site</a></p>
 
 <p align="center">Se este app te poupou tempo, deixa uma estrela no repositório: <a href="https://github.com/w32x/ByteClean/stargazers">github.com/w32x/ByteClean</a>.</p>
